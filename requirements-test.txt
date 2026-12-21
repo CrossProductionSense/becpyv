@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Test-only dependencies. Not shipped in the kit.
+# capstone: the AOB regression fixtures. ruff: scripts/lint.py python (config in ruff.toml).
+capstone==5.0.9
+ruff==0.17.8

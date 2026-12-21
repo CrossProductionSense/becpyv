@@ -1,0 +1,1592 @@
+{
+  "schema": 1,
+  "tools": [
+    {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "job": "Native binary analyzer. Headless and GUI.",
+      "method": "github-release",
+      "repo": "NationalSecurityAgency/ghidra",
+      "asset_pattern": "^ghidra_.+_PUBLIC_.+\\.zip$",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "ghidra",
+          "exe_glob": "ghidraRun.bat"
+        },
+        {
+          "name": "analyzeHeadless",
+          "exe_glob": "analyzeHeadless.bat"
+        }
+      ]
+    },
+    {
+      "id": "ghidriff",
+      "name": "ghidriff",
+      "job": "Diff two versions of a native binary over the kit Ghidra: added, removed and changed functions as Markdown and JSON.",
+      "method": "pip-venv",
+      "package": "ghidriff",
+      "requires": [
+        "ghidra"
+      ],
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "ghidriff",
+          "exe_glob": "ghidriff.exe",
+          "ghidra_env": true
+        }
+      ]
+    },
+    {
+      "id": "imhex",
+      "name": "ImHex",
+      "job": "Hex editor with patterns and a CLI.",
+      "method": "github-release",
+      "repo": "WerWolv/ImHex",
+      "asset_pattern": "^imhex-.+-Windows-Portable-x86_64\\.zip$",
+      "shims": [
+        {
+          "name": "imhex",
+          "exe_glob": "imhex.exe"
+        }
+      ]
+    },
+    {
+      "id": "die",
+      "name": "Detect It Easy",
+      "job": "Identify compilers, packers and file types. diec is the CLI.",
+      "method": "github-release",
+      "repo": "horsicq/DIE-engine",
+      "asset_pattern": "^die_win64_qt6_[0-9.]+\\.zip$",
+      "shims": [
+        {
+          "name": "diec",
+          "exe_glob": "diec.exe"
+        }
+      ]
+    },
+    {
+      "id": "x64dbg",
+      "name": "x64dbg",
+      "job": "Windows user-mode debugger.",
+      "method": "github-release",
+      "repo": "x64dbg/x64dbg",
+      "asset_pattern": "^snapshot_[0-9].+\\.zip$",
+      "shims": [
+        {
+          "name": "x64dbg",
+          "exe_glob": "x64dbg.exe",
+          "prefer_path": "\\\\x64\\\\"
+        }
+      ]
+    },
+    {
+      "id": "pe-bear",
+      "name": "PE-bear",
+      "job": "PE header viewer and editor.",
+      "method": "github-release",
+      "repo": "hasherezade/pe-bear",
+      "asset_pattern": "^PE-bear_.+_qt6_x64_win_.+\\.zip$",
+      "shims": [
+        {
+          "name": "pe-bear",
+          "exe_glob": "PE-bear.exe"
+        }
+      ]
+    },
+    {
+      "id": "dnspyex",
+      "name": "dnSpyEx",
+      "job": ".NET debugger and assembly editor.",
+      "method": "github-release",
+      "repo": "dnSpyEx/dnSpy",
+      "asset_pattern": "^dnSpy-net-win64\\.zip$",
+      "shims": [
+        {
+          "name": "dnspy",
+          "exe_glob": "dnSpy.exe"
+        }
+      ]
+    },
+    {
+      "id": "de4dotex",
+      "name": "de4dotEx",
+      "job": "Remove .NET obfuscation (names, strings, control flow) before decompiling; writes a new file.",
+      "method": "github-release",
+      "repo": "GDATAAdvancedAnalytics/de4dotEx",
+      "asset_pattern": "^de4dotEx-[0-9.]+-net10\\.0-win-x64\\.zip$",
+      "shims": [
+        {
+          "name": "de4dot",
+          "exe_glob": "de4dot.exe"
+        }
+      ]
+    },
+    {
+      "id": "ilspy",
+      "name": "ILSpy",
+      "job": ".NET assembly browser with C# source recovery, GUI, self-contained.",
+      "method": "github-release",
+      "repo": "icsharpcode/ILSpy",
+      "asset_pattern": "^ILSpy_windows_selfcontained_.+-x64\\.zip$",
+      "shims": [
+        {
+          "name": "ilspy",
+          "exe_glob": "ILSpy.exe"
+        }
+      ]
+    },
+    {
+      "id": "ilspycmd",
+      "name": "ilspycmd",
+      "job": ".NET C# source recovery CLI. This is what an agent should run.",
+      "method": "dotnet-tool",
+      "package": "ilspycmd",
+      "shims": [
+        {
+          "name": "ilspycmd",
+          "exe_glob": "ilspycmd.exe"
+        }
+      ]
+    },
+    {
+      "id": "assetripper",
+      "name": "AssetRipper",
+      "job": "Unity extractor.",
+      "method": "github-release",
+      "repo": "AssetRipper/AssetRipper",
+      "asset_pattern": "^AssetRipper_win_x64\\.zip$",
+      "shims": [
+        {
+          "name": "assetripper",
+          "exe_glob": "AssetRipper*.exe",
+          "prefer_path": "CLI"
+        }
+      ]
+    },
+    {
+      "id": "il2cppdumper",
+      "name": "Il2CppDumper",
+      "job": "Unity IL2CPP metadata dumper.",
+      "method": "github-release",
+      "repo": "Perfare/Il2CppDumper",
+      "asset_pattern": "^Il2CppDumper-win-.+\\.zip$",
+      "shims": [
+        {
+          "name": "il2cppdumper",
+          "exe_glob": "Il2CppDumper.exe"
+        }
+      ]
+    },
+    {
+      "id": "cpp2il",
+      "name": "Cpp2IL preview",
+      "job": "Unity IL2CPP dumper for metadata v23 to v39 (Unity 6000.x); Il2CppDumper stops at v31. Pinned preview build.",
+      "method": "github-release",
+      "repo": "SamboyCoding/Cpp2IL",
+      "release": "2022.1.0-pre-release.21",
+      "asset_pattern": "^Cpp2IL-.+-Windows\\.exe$",
+      "shims": [
+        {
+          "name": "cpp2il",
+          "exe_glob": "Cpp2IL-*-Windows.exe"
+        }
+      ],
+      "unpack": "raw"
+    },
+    {
+      "id": "fmodel",
+      "name": "FModel",
+      "job": "Unreal pak and IoStore browser.",
+      "method": "github-release",
+      "repo": "4sval/FModel",
+      "asset_pattern": "^FModel\\.zip$",
+      "shims": [
+        {
+          "name": "fmodel",
+          "exe_glob": "FModel.exe"
+        }
+      ]
+    },
+    {
+      "id": "fmodel-mcp",
+      "name": "FModel MCP",
+      "job": "Optional headless Unreal pak/IoStore browser and exporter for agents (stdio MCP on CUE4Parse); run with --config <json>. No client registration at install time.",
+      "method": "github-release",
+      "repo": "MayankS-Code/fmodel-mcp",
+      "asset_pattern": "^fmodel-mcp-[0-9.]+-win-x64\\.zip$",
+      "shims": [
+        {
+          "name": "fmodel-mcp",
+          "exe_glob": "FModel.Mcp.exe"
+        }
+      ]
+    },
+    {
+      "id": "craft-anything",
+      "name": "Craft Anything",
+      "job": "Optional clean-room study of a website, app or game with an evidence and unknowns journal, and an agent rebuild of it in a new folder; portable GUI and CLI with a stdio MCP server (31 tools by default, more with toolsets). No client registration at install time.",
+      "method": "github-release",
+      "repo": "storytold/craft-anything",
+      "asset_pattern": "^craft-anything-[0-9.]+-windows-x64-portable\\.zip$",
+      "portable_data": "CraftAnythingData",
+      "shims": [
+        {
+          "name": "craft-anything",
+          "exe_glob": "craft-anything.exe"
+        },
+        {
+          "name": "craft-anything-cli",
+          "exe_glob": "craft-anything-cli.exe"
+        }
+      ]
+    },
+    {
+      "id": "repak",
+      "name": "repak",
+      "job": "Unreal .pak CLI.",
+      "method": "github-release",
+      "repo": "trumank/repak",
+      "asset_pattern": "^repak_cli-x86_64-pc-windows-msvc\\.zip$",
+      "shims": [
+        {
+          "name": "repak",
+          "exe_glob": "repak.exe"
+        }
+      ]
+    },
+    {
+      "id": "ree-pak",
+      "name": "ree-pak-cli",
+      "job": "RE Engine (Capcom) .pak unpack and repack. Real file names need a path list for the game.",
+      "method": "github-release",
+      "repo": "eigeen/ree-pak-rs",
+      "asset_pattern": "^ree-pak-cli\\.exe$",
+      "unpack": "raw",
+      "shims": [
+        {
+          "name": "ree-pak",
+          "exe_glob": "ree-pak-cli.exe"
+        }
+      ]
+    },
+    {
+      "id": "retoc",
+      "name": "retoc",
+      "job": "Unreal IoStore .utoc/.ucas CLI.",
+      "method": "github-release",
+      "repo": "trumank/retoc",
+      "asset_pattern": "^retoc_cli-x86_64-pc-windows-msvc\\.zip$",
+      "shims": [
+        {
+          "name": "retoc",
+          "exe_glob": "retoc.exe"
+        }
+      ]
+    },
+    {
+      "id": "uassetgui",
+      "name": "UAssetGUI",
+      "job": "Unreal asset editor.",
+      "method": "github-files",
+      "repo": "atenfyr/UAssetGUI",
+      "files": [
+        "UAssetGUI.exe"
+      ],
+      "shims": [
+        {
+          "name": "uassetgui",
+          "exe_glob": "UAssetGUI.exe"
+        }
+      ]
+    },
+    {
+      "id": "directxtex",
+      "name": "DirectXTex tools",
+      "job": "DDS convert, assemble and diagnose.",
+      "method": "github-files",
+      "repo": "microsoft/DirectXTex",
+      "files": [
+        "texconv.exe",
+        "texassemble.exe",
+        "texdiag.exe"
+      ],
+      "shims": [
+        {
+          "name": "texconv",
+          "exe_glob": "texconv.exe"
+        },
+        {
+          "name": "texassemble",
+          "exe_glob": "texassemble.exe"
+        },
+        {
+          "name": "texdiag",
+          "exe_glob": "texdiag.exe"
+        }
+      ]
+    },
+    {
+      "id": "uabea",
+      "name": "UABEA",
+      "job": "Surgical Unity asset and bundle edits. The build that ships a Windows zip.",
+      "method": "github-release",
+      "repo": "nesrak1/UABEA",
+      "asset_pattern": "^uabea-windows\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "bepinex5",
+      "name": "BepInEx 5",
+      "job": "Unity Mono plugin loader. Drop into a game folder.",
+      "method": "github-release",
+      "repo": "BepInEx/BepInEx",
+      "asset_pattern": "^BepInEx_win_x64_.+\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "melonloader",
+      "name": "MelonLoader",
+      "job": "Unity Mono and IL2CPP loader. Drop into a game folder.",
+      "method": "github-release",
+      "repo": "LavaGang/MelonLoader",
+      "asset_pattern": "^MelonLoader\\.x64\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "unityexplorer-bepinex5",
+      "name": "UnityExplorer for BepInEx 5 Mono",
+      "job": "In-game Unity inspector plugin.",
+      "method": "github-release",
+      "repo": "yukieiji/UnityExplorer",
+      "asset_pattern": "^UnityExplorer\\.BepInEx5\\.Mono\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "unityexplorer-bepinex6",
+      "name": "UnityExplorer for BepInEx 6 Mono",
+      "job": "In-game Unity inspector plugin for a BepInEx 6 Mono game.",
+      "method": "github-release",
+      "repo": "yukieiji/UnityExplorer",
+      "asset_pattern": "^UnityExplorer\\.BepInEx6\\.Mono\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "unityexplorer-melon-il2cpp",
+      "name": "UnityExplorer for MelonLoader IL2CPP",
+      "job": "In-game Unity inspector plugin for MelonLoader IL2CPP.",
+      "method": "github-release",
+      "repo": "yukieiji/UnityExplorer",
+      "asset_pattern": "^UnityExplorer\\.MelonLoader\\.IL2CPP\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "ue4ss",
+      "name": "UE4SS experimental",
+      "job": "Unreal Lua scripting and SDK dumper. Drop into a game folder.",
+      "method": "github-release",
+      "repo": "UE4SS-RE/RE-UE4SS",
+      "release": "experimental-latest",
+      "asset_pattern": "^UE4SS_.+\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "renderdoc",
+      "name": "RenderDoc",
+      "job": "Frame capture. renderdoccmd is the CLI.",
+      "method": "renderdoc-stable-zip",
+      "repo": "baldurk/renderdoc",
+      "shims": [
+        {
+          "name": "renderdoccmd",
+          "exe_glob": "renderdoccmd.exe"
+        },
+        {
+          "name": "qrenderdoc",
+          "exe_glob": "qrenderdoc.exe"
+        }
+      ]
+    },
+    {
+      "id": "minhook",
+      "name": "MinHook",
+      "job": "Small C detour library. Use SafetyHook for new C++.",
+      "method": "github-release",
+      "repo": "TsudaKageyu/minhook",
+      "asset_pattern": "^MinHook_.+_bin\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "safetyhook",
+      "name": "SafetyHook",
+      "job": "C++ hook library, amalgamated sources for new hooks.",
+      "method": "github-release",
+      "repo": "cursey/safetyhook",
+      "asset_pattern": "^safetyhook-amalgamated-zydis\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "frida",
+      "name": "Frida",
+      "job": "Dynamic instrumentation CLI.",
+      "method": "pip-venv",
+      "package": "frida-tools",
+      "shims": [
+        {
+          "name": "frida",
+          "exe_glob": "frida.exe"
+        }
+      ]
+    },
+    {
+      "id": "jadx",
+      "name": "JADX",
+      "job": "Android DEX/APK and Java bytecode to Java source, CLI and GUI.",
+      "method": "github-release",
+      "repo": "skylot/jadx",
+      "asset_pattern": "^jadx-[0-9].+\\.zip$",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "jadx",
+          "exe_glob": "jadx.bat"
+        },
+        {
+          "name": "jadx-gui",
+          "exe_glob": "jadx-gui.bat"
+        }
+      ]
+    },
+    {
+      "id": "capa-rules",
+      "name": "capa capability rules",
+      "job": "Released capability rules for capa, without malware test samples.",
+      "method": "github-archive",
+      "repo": "mandiant/capa-rules",
+      "ref": "release",
+      "shims": []
+    },
+    {
+      "id": "capa-source",
+      "name": "capa source and library signatures",
+      "job": "Released capa source and bundled library-identification signatures; no testfiles submodule.",
+      "method": "github-archive",
+      "repo": "mandiant/capa",
+      "ref": "release",
+      "shims": []
+    },
+    {
+      "id": "capa",
+      "name": "capa",
+      "job": "Identify executable capabilities from static rules; findings need confirmation.",
+      "method": "pip-venv",
+      "package": "flare-capa",
+      "requires": [
+        "capa-rules",
+        "capa-source"
+      ],
+      "shims": [
+        {
+          "name": "capa",
+          "exe_glob": "capa.exe"
+        }
+      ]
+    },
+    {
+      "id": "kaitai",
+      "name": "Kaitai Struct compiler",
+      "job": "Compile documented binary format descriptions into parsers.",
+      "method": "github-release",
+      "repo": "kaitai-io/kaitai_struct_compiler",
+      "asset_pattern": "^kaitai-struct-compiler-[0-9].+\\.zip$",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "kaitai-struct-compiler",
+          "exe_glob": "kaitai-struct-compiler.bat"
+        }
+      ]
+    },
+    {
+      "id": "pyinstxtractor-ng",
+      "name": "pyinstxtractor-ng",
+      "job": "Extract PyInstaller executables. Python bytecode decompilation is a separate step.",
+      "method": "github-files",
+      "repo": "pyinstxtractor/pyinstxtractor-ng",
+      "files": [
+        "pyinstxtractor-ng.exe"
+      ],
+      "shims": [
+        {
+          "name": "pyinstxtractor-ng",
+          "exe_glob": "pyinstxtractor-ng.exe"
+        }
+      ]
+    },
+    {
+      "id": "pycdc",
+      "name": "pycdc and pycdas",
+      "job": "Python bytecode (.pyc) to source (pycdc) or disassembly (pycdas). Recent Python versions decompile only in part.",
+      "method": "github-files",
+      "repo": "extremecoders-re/decompyle-builds",
+      "files": [
+        "pycdc.exe",
+        "pycdas.exe"
+      ],
+      "shims": [
+        {
+          "name": "pycdc",
+          "exe_glob": "pycdc.exe"
+        },
+        {
+          "name": "pycdas",
+          "exe_glob": "pycdas.exe"
+        }
+      ]
+    },
+    {
+      "id": "wasm-tools",
+      "name": "wasm-tools",
+      "job": "Inspect, validate, disassemble and assemble WebAssembly modules and components.",
+      "method": "github-release",
+      "repo": "bytecodealliance/wasm-tools",
+      "asset_pattern": "^wasm-tools-[0-9].+-x86_64-windows\\.zip$",
+      "shims": [
+        {
+          "name": "wasm-tools",
+          "exe_glob": "wasm-tools.exe"
+        }
+      ]
+    },
+    {
+      "id": "unluac",
+      "name": "unluac-rs",
+      "job": "Compiled Lua 5.0 to 5.5, LuaJIT 2.1 and Luau bytecode back to Lua source.",
+      "method": "github-release",
+      "repo": "x3zvawq/unluac-rs",
+      "asset_pattern": "^unluac-[0-9.]+-windows-x86_64\\.exe$",
+      "unpack": "raw",
+      "shims": [
+        {
+          "name": "unluac",
+          "exe_glob": "unluac-*-windows-x86_64.exe"
+        }
+      ]
+    },
+    {
+      "id": "apktool",
+      "name": "Apktool",
+      "job": "Decode APK resources and smali, and rebuild APKs. Signing and device tools are separate.",
+      "method": "github-release",
+      "repo": "iBotPeaches/Apktool",
+      "asset_pattern": "^apktool_[0-9].+\\.jar$",
+      "unpack": "raw",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "apktool",
+          "exe_glob": "apktool_*.jar",
+          "java_jar": true
+        }
+      ]
+    },
+    {
+      "id": "vineflower",
+      "name": "Vineflower",
+      "job": "JVM bytecode to Java source, JAR; a second opinion for JADX output.",
+      "method": "github-release",
+      "repo": "Vineflower/vineflower",
+      "asset_pattern": "^vineflower-[0-9.]+\\.jar$",
+      "unpack": "raw",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "vineflower",
+          "exe_glob": "vineflower-*.jar",
+          "java_jar": true
+        }
+      ]
+    },
+    {
+      "id": "ffdec",
+      "name": "JPEXS FFDec",
+      "job": "Flash and Scaleform SWF/GFX: export ActionScript, images, shapes and sounds, edit and reimport.",
+      "method": "github-release",
+      "repo": "jindrapetrik/jpexs-decompiler",
+      "asset_pattern": "^ffdec_[0-9.]+\\.zip$",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "ffdec-cli",
+          "exe_glob": "ffdec-cli.exe"
+        },
+        {
+          "name": "ffdec",
+          "exe_glob": "ffdec.exe"
+        }
+      ]
+    },
+    {
+      "id": "uber-apk-signer",
+      "name": "uber-apk-signer",
+      "job": "Sign and zipalign rebuilt APKs.",
+      "method": "github-release",
+      "repo": "patrickfav/uber-apk-signer",
+      "asset_pattern": "^uber-apk-signer-[0-9.]+\\.jar$",
+      "unpack": "raw",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "uber-apk-signer",
+          "exe_glob": "uber-apk-signer-*.jar",
+          "java_jar": true
+        }
+      ]
+    },
+    {
+      "id": "asar",
+      "name": "Electron ASAR",
+      "job": "List, extract and repack Electron ASAR archives. Requires Node 22.12+.",
+      "method": "npm-tool",
+      "package": "@electron/asar",
+      "shims": [
+        {
+          "name": "asar",
+          "exe_glob": "asar.cmd"
+        }
+      ]
+    },
+    {
+      "id": "wakaru",
+      "name": "wakaru",
+      "job": "Split webpack and similar JavaScript bundles into modules and turn minified code back into readable source.",
+      "method": "npm-tool",
+      "package": "@wakaru/cli",
+      "shims": [
+        {
+          "name": "wakaru",
+          "exe_glob": "wakaru.cmd",
+          "prefer_path": "node_modules[/\\\\]\\.bin"
+        }
+      ]
+    },
+    {
+      "id": "lief",
+      "name": "LIEF Python library",
+      "job": "Parse and modify PE, ELF and Mach-O files from an isolated Python environment, Python 3.9+.",
+      "method": "pip-venv",
+      "package": "lief",
+      "shims": []
+    },
+    {
+      "id": "upx",
+      "name": "UPX",
+      "job": "Executable packer and unpacker; unpack a target before static analysis.",
+      "method": "github-release",
+      "repo": "upx/upx",
+      "asset_pattern": "^upx-.+-win64\\.zip$",
+      "shims": [
+        {
+          "name": "upx",
+          "exe_glob": "upx.exe"
+        }
+      ]
+    },
+    {
+      "id": "yara",
+      "name": "YARA",
+      "job": "Pattern-matching scanner for files and memory; the rules are yours.",
+      "method": "github-release",
+      "repo": "VirusTotal/yara",
+      "asset_pattern": "^yara-.+-win64\\.zip$",
+      "shims": [
+        {
+          "name": "yara",
+          "exe_glob": "yara64.exe"
+        },
+        {
+          "name": "yarac",
+          "exe_glob": "yarac64.exe"
+        }
+      ]
+    },
+    {
+      "id": "yara-x",
+      "name": "YARA-X",
+      "job": "Pattern scanner, the maintained successor of YARA, with JSON output and a rule formatter; the rules are yours.",
+      "method": "github-release",
+      "repo": "VirusTotal/yara-x",
+      "asset_pattern": "^yara-x-v[0-9.]+-x86_64-pc-windows-msvc\\.zip$",
+      "shims": [
+        {
+          "name": "yr",
+          "exe_glob": "yr.exe"
+        }
+      ]
+    },
+    {
+      "id": "gore-sym",
+      "name": "GoReSym",
+      "job": "Recover function names and build info from stripped Go binaries. Archived upstream; redress is the maintained route.",
+      "method": "github-release",
+      "repo": "mandiant/GoReSym",
+      "asset_pattern": "^GoReSym-windows\\.zip$",
+      "shims": [
+        {
+          "name": "gore-sym",
+          "exe_glob": "GoReSym.exe"
+        }
+      ]
+    },
+    {
+      "id": "redress",
+      "name": "redress",
+      "job": "Go binaries: compiler, build ID, modules, packages, types and source layout, stripped or not.",
+      "method": "github-release",
+      "repo": "goretk/redress",
+      "asset_pattern": "^redress-v[0-9.]+-windows\\.zip$",
+      "shims": [
+        {
+          "name": "redress",
+          "exe_glob": "redress.exe"
+        }
+      ]
+    },
+    {
+      "id": "dependencies",
+      "name": "Dependencies",
+      "job": "DLL dependency and import viewer, CLI and GUI.",
+      "method": "github-release",
+      "repo": "lucasg/Dependencies",
+      "asset_pattern": "^Dependencies_x64_Release\\.zip$",
+      "shims": [
+        {
+          "name": "dependencies",
+          "exe_glob": "Dependencies.exe"
+        },
+        {
+          "name": "dependencies-gui",
+          "exe_glob": "DependenciesGui.exe"
+        }
+      ]
+    },
+    {
+      "id": "rizin",
+      "name": "Rizin",
+      "job": "Scriptable binary analysis framework and CLI.",
+      "method": "github-release",
+      "repo": "rizinorg/rizin",
+      "asset_pattern": "^rizin-windows-static-v.+\\.zip$",
+      "shims": [
+        {
+          "name": "rizin",
+          "exe_glob": "rizin.exe"
+        },
+        {
+          "name": "rz-bin",
+          "exe_glob": "rz-bin.exe"
+        },
+        {
+          "name": "rz-diff",
+          "exe_glob": "rz-diff.exe"
+        },
+        {
+          "name": "rz-asm",
+          "exe_glob": "rz-asm.exe"
+        }
+      ]
+    },
+    {
+      "id": "systeminformer",
+      "name": "System Informer",
+      "job": "Process, handle, module and memory inspector. The amd64 build.",
+      "method": "github-release",
+      "repo": "winsiderss/systeminformer",
+      "asset_pattern": "^systeminformer-.+-bin\\.zip$",
+      "shims": [
+        {
+          "name": "systeminformer",
+          "exe_glob": "SystemInformer.exe",
+          "prefer_path": "amd64.SystemInformer"
+        },
+        {
+          "name": "peview",
+          "exe_glob": "peview.exe",
+          "prefer_path": "amd64.peview"
+        }
+      ]
+    },
+    {
+      "id": "floss",
+      "name": "FLOSS",
+      "job": "Extract obfuscated and runtime strings from executables. Python 3.10+.",
+      "method": "pip-venv",
+      "package": "flare-floss",
+      "shims": [
+        {
+          "name": "floss",
+          "exe_glob": "floss.exe"
+        }
+      ]
+    },
+    {
+      "id": "unitypy",
+      "name": "UnityPy",
+      "job": "Script Unity asset and bundle extraction in an isolated Python environment. Python 3.8+.",
+      "method": "pip-venv",
+      "package": "UnityPy",
+      "shims": []
+    },
+    {
+      "id": "capstone",
+      "name": "Capstone disassembly library",
+      "job": "Python disassembly engine used by aob-gen.",
+      "method": "pip-venv",
+      "package": "capstone",
+      "shims": []
+    },
+    {
+      "id": "frosty-editor",
+      "name": "Frosty Editor",
+      "job": "Frostbite mod editor. The stable release, not the rewrite.",
+      "method": "github-release",
+      "repo": "CadeEvs/FrostyToolsuite",
+      "asset_pattern": "^FrostyEditor\\.zip$",
+      "shims": [
+        {
+          "name": "frosty-editor",
+          "exe_glob": "FrostyEditor.exe"
+        }
+      ]
+    },
+    {
+      "id": "frosty-modmanager",
+      "name": "Frosty Mod Manager",
+      "job": "Apply Frostbite mods.",
+      "method": "github-release",
+      "repo": "CadeEvs/FrostyToolsuite",
+      "asset_pattern": "^FrostyModManager\\.zip$",
+      "shims": [
+        {
+          "name": "frosty-modmanager",
+          "exe_glob": "FrostyModManager.exe"
+        }
+      ]
+    },
+    {
+      "id": "godot",
+      "name": "Godot",
+      "job": "Godot editor, current stable mono win64, console build.",
+      "method": "github-release",
+      "repo": "godotengine/godot",
+      "asset_pattern": "^Godot_v.+-stable_mono_win64\\.zip$",
+      "shims": [
+        {
+          "name": "godot",
+          "exe_glob": "*_console.exe"
+        }
+      ]
+    },
+    {
+      "id": "gdre",
+      "name": "GDRE Tools",
+      "job": "Extract and recover packed Godot games.",
+      "method": "github-release",
+      "repo": "GDRETools/gdsdecomp",
+      "asset_pattern": "^GDRE_tools-.+-windows\\.zip$",
+      "shims": [
+        {
+          "name": "gdre",
+          "exe_glob": "gdre_tools.exe"
+        }
+      ]
+    },
+    {
+      "id": "ikemen-go",
+      "name": "IKEMEN Go",
+      "job": "Open-source fighting-game engine.",
+      "method": "github-release",
+      "repo": "ikemen-engine/Ikemen-GO",
+      "asset_pattern": "^Ikemen_GO-.+-windows\\.zip$",
+      "shims": [
+        {
+          "name": "ikemen-go",
+          "exe_glob": "Ikemen_GO.exe"
+        }
+      ]
+    },
+    {
+      "id": "pixelorama",
+      "name": "Pixelorama",
+      "job": "Pixel art editor.",
+      "method": "github-release",
+      "repo": "Orama-Interactive/Pixelorama",
+      "asset_pattern": "^Pixelorama-Windows-64bit\\.zip$",
+      "shims": [
+        {
+          "name": "pixelorama",
+          "exe_glob": "Pixelorama.exe"
+        }
+      ]
+    },
+    {
+      "id": "7zip",
+      "name": "7-Zip",
+      "job": "Archive tool. Also unpacks the LDtk installer and the OpenBOR rar into the sandbox.",
+      "method": "github-release",
+      "repo": "ip7z/7zip",
+      "asset_pattern": "^7z[0-9]+-x64\\.msi$",
+      "unpack": "msi-admin",
+      "shims": [
+        {
+          "name": "7z",
+          "exe_glob": "7z.exe"
+        }
+      ]
+    },
+    {
+      "id": "ldtk",
+      "name": "LDtk",
+      "job": "2D level editor. The Windows installer is unpacked. It is not run.",
+      "method": "github-release",
+      "repo": "deepnight/ldtk",
+      "asset_pattern": "^LDtk-.+-installer\\.exe$",
+      "unpack": "nsis-app64",
+      "shims": [
+        {
+          "name": "ldtk",
+          "exe_glob": "LDtk.exe"
+        }
+      ]
+    },
+    {
+      "id": "openbor",
+      "name": "OpenBOR",
+      "job": "Open Beats of Rage engine. The Windows rar is unpacked.",
+      "method": "github-release",
+      "repo": "DCurrent/openbor",
+      "asset_pattern": "^OpenBOR\\.v.+\\.rar$",
+      "unpack": "7z",
+      "shims": [
+        {
+          "name": "openbor",
+          "exe_glob": "OpenBOR.exe"
+        }
+      ]
+    },
+    {
+      "id": "fighter-factory",
+      "name": "Fighter Factory",
+      "job": "Sprite and fighting-game toolset. Official Windows portable, x64 build.",
+      "method": "virtualltek-portable",
+      "shims": [
+        {
+          "name": "fighter-factory",
+          "exe_glob": "ffs.exe",
+          "prefer_path": "\\\\x64\\\\",
+          "require_path": "\\\\x64\\\\ffs\\.exe$"
+        }
+      ]
+    },
+    {
+      "id": "hd2-runtime-sdk",
+      "name": "HD2Runtime SDK",
+      "job": "Helldivers 2 runtime SDK drop-in.",
+      "method": "github-release",
+      "repo": "SkyeShade/HD2Runtime",
+      "asset_pattern": "^HD2Runtime-.+-sdk\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "hd2-runtime",
+      "name": "HD2Runtime",
+      "job": "Helldivers 2 runtime drop-in.",
+      "method": "github-release",
+      "repo": "SkyeShade/HD2Runtime",
+      "asset_pattern": "^HD2Runtime-.+-runtime\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "hd2-runtime-examples",
+      "name": "HD2Runtime example projects",
+      "job": "Helldivers 2 runtime example projects.",
+      "method": "github-release",
+      "repo": "SkyeShade/HD2Runtime",
+      "asset_pattern": "^HD2Runtime-.+-example-projects\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "hd2-runtime-template",
+      "name": "HD2Runtime mod template",
+      "job": "Helldivers 2 mod template.",
+      "method": "github-release",
+      "repo": "SkyeShade/HD2Runtime",
+      "asset_pattern": "^HD2Runtime-ModTemplate-.+\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "hd2-modbuilder",
+      "name": "HD2Runtime ModBuilder",
+      "job": "Helldivers 2 gameplay mod builder.",
+      "method": "github-release",
+      "repo": "SkyeShade/HD2Runtime-ModBuilder",
+      "asset_pattern": "^HD2Runtime-ModBuilder-.+-win-x64\\.zip$",
+      "shims": [
+        {
+          "name": "hd2-modbuilder",
+          "exe_glob": "HD2RuntimeModBuilder.exe"
+        }
+      ]
+    },
+    {
+      "id": "hd2-sdk-community",
+      "name": "HD2 SDK Community Edition",
+      "job": "Helldivers 2 community SDK.",
+      "method": "github-release",
+      "repo": "Boxofbiscuits97/HD2SDK-CommunityEdition",
+      "asset_pattern": "^HD2SDK-CommunityEditionV.+\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "bingus-shared-loader",
+      "name": "Bingus Shared Loader",
+      "job": "Loader required by HD2Runtime. No executable. Copy it into the game when a mod needs it.",
+      "method": "github-release",
+      "repo": "CowboyBingus/BingusSharedLoader",
+      "asset_pattern": "^Bingus-Shared-Loader-.+\\.zip$",
+      "shims": []
+    },
+    {
+      "id": "r2api",
+      "name": "R2API",
+      "job": "Risk of Rain 2 mod API source from the current release tag.",
+      "method": "github-archive",
+      "repo": "risk-of-thunder/R2API",
+      "ref": "release",
+      "shims": []
+    },
+    {
+      "id": "theoryengine",
+      "name": "TheoryEngine",
+      "job": "Sleeping Dogs Definitive Edition engine source. Not the game executable.",
+      "method": "github-archive",
+      "repo": "SDmodding/TheoryEngine",
+      "shims": []
+    },
+    {
+      "id": "sleeping-dogs-sdk",
+      "name": "Sleeping Dogs SDK",
+      "job": "Sleeping Dogs Definitive Edition dev-kit plugin source. Not the game executable.",
+      "method": "github-archive",
+      "repo": "SDmodding/SDK",
+      "shims": []
+    },
+    {
+      "id": "sleeping-dogs-sdk-playground",
+      "name": "Sleeping Dogs SDK playground",
+      "job": "Example projects for the Sleeping Dogs SDK.",
+      "method": "github-archive",
+      "repo": "SDmodding/SDK-Playground",
+      "shims": []
+    },
+    {
+      "id": "wolvenkit",
+      "name": "WolvenKit",
+      "job": "REDengine editor for Cyberpunk 2077 and The Witcher 3.",
+      "method": "github-release",
+      "repo": "WolvenKit/WolvenKit",
+      "asset_pattern": "^WolvenKit-[0-9].+\\.zip$",
+      "shims": [
+        {
+          "name": "wolvenkit",
+          "exe_glob": "WolvenKit.exe"
+        }
+      ]
+    },
+    {
+      "id": "wolvenkit-cli",
+      "name": "WolvenKit CLI",
+      "job": "REDengine archive and asset CLI for scripted work.",
+      "method": "github-release",
+      "repo": "WolvenKit/WolvenKit",
+      "asset_pattern": "^WolvenKit\\.Console-[0-9].+\\.zip$",
+      "shims": [
+        {
+          "name": "wolvenkit-cli",
+          "exe_glob": "WolvenKit.CLI.exe"
+        }
+      ]
+    },
+    {
+      "id": "modengine2",
+      "name": "Mod Engine 2",
+      "job": "Older FromSoftware mod loader, archived upstream, kept for mods that ship its config; me3 is the maintained route.",
+      "method": "github-release",
+      "repo": "soulsmods/ModEngine2",
+      "asset_pattern": "^ModEngine-.+-win64\\.zip$",
+      "shims": [
+        {
+          "name": "modengine2",
+          "exe_glob": "modengine2_launcher.exe"
+        }
+      ]
+    },
+    {
+      "id": "me3",
+      "name": "me3",
+      "job": "FromSoftware mod loader: Elden Ring, Nightreign, Armored Core VI, Sekiro, Dark Souls III.",
+      "method": "github-release",
+      "repo": "garyttierney/me3",
+      "asset_pattern": "^me3-windows-amd64\\.zip$",
+      "shims": [
+        {
+          "name": "me3",
+          "exe_glob": "me3.exe"
+        }
+      ]
+    },
+    {
+      "id": "smithbox",
+      "name": "Smithbox",
+      "job": "FromSoftware param, map and regulation editor. OpenGL build.",
+      "method": "github-release",
+      "repo": "vawser/Smithbox",
+      "asset_pattern": "^Smithbox[_-].+\\.zip$",
+      "shims": [
+        {
+          "name": "smithbox",
+          "exe_glob": "Smithbox.OpenGL.exe"
+        }
+      ]
+    },
+    {
+      "id": "crowbar",
+      "name": "Crowbar",
+      "job": "Source engine model compiler and MDL-to-QC/SMD recovery. The 7-Zip archive.",
+      "method": "github-release",
+      "repo": "ZeqMacaw/Crowbar",
+      "asset_pattern": "^Crowbar_.+\\.7z$",
+      "unpack": "7z",
+      "shims": [
+        {
+          "name": "crowbar",
+          "exe_glob": "Crowbar.exe"
+        }
+      ]
+    },
+    {
+      "id": "bspsrc",
+      "name": "BSPSource",
+      "job": "Decompile Source engine BSP maps to VMF. Java 24+.",
+      "method": "github-release",
+      "repo": "ata4/bspsrc",
+      "asset_pattern": "^bspsrc-jar-only\\.zip$",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "bspsrc",
+          "exe_glob": "bspsrc.jar",
+          "java_jar": true
+        }
+      ]
+    },
+    {
+      "id": "source2viewer",
+      "name": "Source 2 Viewer",
+      "job": "Browse and export Source 2 VPK and asset files, GUI.",
+      "method": "github-files",
+      "repo": "ValveResourceFormat/ValveResourceFormat",
+      "files": [
+        "Source2Viewer.exe"
+      ],
+      "shims": [
+        {
+          "name": "source2viewer",
+          "exe_glob": "Source2Viewer.exe"
+        }
+      ]
+    },
+    {
+      "id": "source2viewer-cli",
+      "name": "Source 2 Viewer CLI",
+      "job": "Export and inspect Source 2 assets from the command line.",
+      "method": "github-release",
+      "repo": "ValveResourceFormat/ValveResourceFormat",
+      "asset_pattern": "^cli-windows-x64\\.zip$",
+      "shims": [
+        {
+          "name": "source2viewer-cli",
+          "exe_glob": "Source2Viewer-CLI.exe"
+        }
+      ]
+    },
+    {
+      "id": "undertalemodtool",
+      "name": "UndertaleModTool",
+      "job": "GameMaker data.win editor with code recovery, GUI.",
+      "method": "github-release",
+      "repo": "UnderminersTeam/UndertaleModTool",
+      "asset_pattern": "^UndertaleModTool_v.+-Windows\\.zip$",
+      "shims": [
+        {
+          "name": "undertalemodtool",
+          "exe_glob": "UndertaleModTool.exe"
+        }
+      ]
+    },
+    {
+      "id": "utmt-cli",
+      "name": "UndertaleModTool CLI",
+      "job": "Scripted GameMaker data.win dumping and patching.",
+      "method": "github-release",
+      "repo": "UnderminersTeam/UndertaleModTool",
+      "asset_pattern": "^UTMT_CLI_v.+-Windows\\.zip$",
+      "shims": [
+        {
+          "name": "utmt-cli",
+          "exe_glob": "UndertaleModCli.exe"
+        }
+      ]
+    },
+    {
+      "id": "rpfm",
+      "name": "RPFM",
+      "job": "Total War pack file manager and editor.",
+      "method": "github-release",
+      "repo": "Frodo45127/rpfm",
+      "asset_pattern": "^rpfm-v.+-x86_64-pc-windows-msvc\\.zip$",
+      "shims": [
+        {
+          "name": "rpfm",
+          "exe_glob": "rpfm_ui.exe"
+        }
+      ]
+    },
+    {
+      "id": "replica-skill",
+      "name": "Replica skills",
+      "job": "Clean-room app recon, rebuild and parity-diff Claude skills (MIT). Copy the replica-* folders into a skills directory to use them.",
+      "method": "github-archive",
+      "repo": "Jakeschincariol/replica-skill",
+      "shims": []
+    },
+    {
+      "id": "rea",
+      "name": "REA (evidence-linked analysis CLI)",
+      "job": "Native analysis over the kit Ghidra (functions, typed decompile, callers), plus readers for Go, .NET, IL2CPP, wasm, pyc, SQLite, pcap and firmware.",
+      "method": "npm-tool",
+      "package": "rea-agents",
+      "package_version": "7.2.0",
+      "npm_integrity": "sha512-cI5q3PhNHIhvpKtY3tqkIDcdfo79S2gcM3xtzzkkz1YYqEyfk7uvu20niLCqvMqyS4Eel03cEfxzg3xj8Ku4pg==",
+      "needs_jdk": 25,
+      "shims": [
+        {
+          "name": "rea",
+          "exe_glob": "rea.cmd",
+          "prefer_path": "node_modules/.bin",
+          "ghidra_env": true
+        },
+        {
+          "name": "rea-mcp",
+          "exe_glob": "rea.cmd",
+          "prefer_path": "node_modules/.bin",
+          "ghidra_env": true
+        }
+      ]
+    },
+    {
+      "id": "reverse-api-engineer",
+      "name": "Reverse API Engineer",
+      "job": "Optional website HTTP API reconstruction into a typed client. No browser or MCP service is started at install time.",
+      "method": "pip-venv",
+      "package": "reverse-api-engineer",
+      "package_version": "0.19.0",
+      "shims": [
+        {
+          "name": "reverse-api-engineer",
+          "exe_glob": "reverse-api-engineer.exe"
+        }
+      ]
+    },
+    {
+      "id": "pe-recon",
+      "name": "PE reconnaissance",
+      "job": "JSON PE fingerprint: bitness, imports and delay imports, exports, PDB key, mitigations, graphics APIs, protection markers, RTTI and proxy candidates.",
+      "method": "local-script",
+      "script": "kit/pe_recon.py",
+      "python": "shared",
+      "shims": [
+        {
+          "name": "pe-recon",
+          "exe_glob": "pe_recon.py",
+          "python_script": true
+        }
+      ]
+    },
+    {
+      "id": "triage",
+      "name": "Target triage",
+      "job": "Identify a file or game folder from its bytes, list the installed analyzers that read it with ready commands; --run keeps quick static results, --deep runs every static analyzer.",
+      "method": "local-script",
+      "script": "kit/triage.py",
+      "python": "shared",
+      "shims": [
+        {
+          "name": "re-triage",
+          "exe_glob": "triage.py",
+          "python_script": true
+        }
+      ],
+      "extra_scripts": [
+        "kit/formats.json"
+      ]
+    },
+    {
+      "id": "rethis",
+      "name": "Agent entry point",
+      "job": "One JSON CLI for agents: plan a request onto the catalog, triage, search tools, run a shim with a bounded wait, doctor; forge-mcp is its opt-in stdio MCP server.",
+      "method": "local-script",
+      "script": "kit/rethis.py",
+      "extra_scripts": [
+        "kit/forge_mcp.py"
+      ],
+      "python": "shared",
+      "shims": [
+        {
+          "name": "rethis",
+          "exe_glob": "rethis.py",
+          "python_script": true
+        },
+        {
+          "name": "forge-mcp",
+          "exe_glob": "forge_mcp.py",
+          "python_script": true
+        }
+      ]
+    },
+    {
+      "id": "aob-gen",
+      "name": "AOB signature generator",
+      "job": "Wildcard AOB signature from a binary RVA or byte pattern; masks relocatable bytes only.",
+      "method": "local-script",
+      "script": "kit/aob_gen.py",
+      "python": "capstone",
+      "requires": [
+        "capstone"
+      ],
+      "shims": [
+        {
+          "name": "aob-gen",
+          "exe_glob": "aob_gen.py",
+          "python_script": true
+        }
+      ]
+    },
+    {
+      "id": "ghidra-mcp-up",
+      "name": "Ghidra MCP status",
+      "job": "Check or launch the local Ghidra MCP stack (8080 plugin, 8081 streamable HTTP).",
+      "method": "local-script",
+      "script": "kit/ghidra_mcp_up.py",
+      "python": "shared",
+      "shims": [
+        {
+          "name": "ghidra-mcp-up",
+          "exe_glob": "ghidra_mcp_up.py",
+          "python_script": true
+        }
+      ]
+    },
+    {
+      "id": "nstool",
+      "name": "nstool",
+      "job": "Nintendo Switch NSP/XCI/NCA/RomFS inspector and extractor.",
+      "method": "github-release",
+      "repo": "jakcron/nstool",
+      "asset_pattern": "^nstool-v[0-9.]+-win_x64\\.zip$",
+      "shims": [
+        {
+          "name": "nstool",
+          "exe_glob": "nstool.exe"
+        }
+      ]
+    },
+    {
+      "id": "switch-toolbox",
+      "name": "Switch Toolbox",
+      "job": "Switch BNTX and common file-format editor (GUI).",
+      "method": "github-release",
+      "repo": "KillzXGaming/Switch-Toolbox",
+      "asset_pattern": "^Toolbox-Latest\\.zip$",
+      "shims": [
+        {
+          "name": "switch-toolbox",
+          "exe_glob": "Toolbox.exe"
+        }
+      ]
+    },
+    {
+      "id": "wadtools",
+      "name": "wadtools",
+      "job": "League of Legends .wad/.wad.client listing and extraction.",
+      "method": "github-release",
+      "repo": "LeagueToolkit/wadtools",
+      "asset_pattern": "^wadtools-[0-9.]+-windows-x64\\.zip$",
+      "shims": [
+        {
+          "name": "wadtools",
+          "exe_glob": "wadtools.exe"
+        }
+      ]
+    },
+    {
+      "id": "quickbms",
+      "name": "QuickBMS",
+      "job": "Generic archive extractor/reimporter with BMS scripts; used here for NeoX NXPK/NPK.",
+      "method": "github-release",
+      "repo": "LittleBigBug/QuickBMS",
+      "asset_pattern": "^quickbms_win\\.zip$",
+      "shims": [
+        {
+          "name": "quickbms",
+          "exe_glob": "quickbms.exe"
+        }
+      ]
+    },
+    {
+      "id": "neoxtractor",
+      "name": "NeoXtractor",
+      "job": "NeoX NPK/EXPK browser and extractor (GUI).",
+      "method": "github-release",
+      "repo": "NeoXtractor/NeoXtractor",
+      "asset_pattern": "^neoxtractor-windows\\.zip$",
+      "shims": [
+        {
+          "name": "neoxtractor",
+          "exe_glob": "neoxtractor.exe"
+        }
+      ]
+    },
+    {
+      "id": "ritobin-tools",
+      "name": "ritobin-tools",
+      "job": "League of Legends BIN definition conversion and inspection.",
+      "method": "github-release",
+      "repo": "LeagueToolkit/ritobin-tools",
+      "asset_pattern": "^ritobin-tools-[0-9.]+-windows-x64\\.zip$",
+      "shims": [
+        {
+          "name": "ritobin-tools",
+          "exe_glob": "ritobin-tools.exe"
+        }
+      ]
+    },
+    {
+      "id": "lol2gltf",
+      "name": "lol2gltf",
+      "job": "League of Legends SKN/SKL/ANM to glTF conversion.",
+      "method": "github-release",
+      "repo": "Crauzer/lol2gltf",
+      "asset_pattern": "^lol2gltf\\.exe$",
+      "shims": [
+        {
+          "name": "lol2gltf",
+          "exe_glob": "lol2gltf.exe"
+        }
+      ],
+      "unpack": "raw"
+    },
+    {
+      "id": "vgmstream",
+      "name": "vgmstream",
+      "job": "Game audio stream decoder; WEM/WPK/BNK-related routes.",
+      "method": "github-release",
+      "repo": "vgmstream/vgmstream",
+      "asset_pattern": "^vgmstream-win64\\.zip$",
+      "shims": [
+        {
+          "name": "vgmstream",
+          "exe_glob": "vgmstream-cli.exe"
+        }
+      ]
+    }
+  ],
+  "retired": [
+    {
+      "id": "assetstudio",
+      "instead": "assetripper",
+      "why": "The AssetStudio repository is archived."
+    },
+    {
+      "id": "dnspy",
+      "instead": "dnspyex",
+      "why": "The original dnSpy repository is archived."
+    },
+    {
+      "id": "uabe",
+      "instead": "uabea",
+      "why": "Original UABE is unsupported. UABEA is the build that still publishes a Windows zip."
+    },
+    {
+      "id": "umodel-ue4",
+      "instead": "fmodel",
+      "why": "UE Viewer/UModel supports older Unreal and many UE4 games. Keep it as a target-specific manual route; FModel, repak and retoc are the default modern Unreal toolset here."
+    },
+    {
+      "id": "cpp2il-2022-binary",
+      "instead": "cpp2il",
+      "why": "Cpp2IL's latest stable binary, 2022.0.7, predates Unity 6 metadata. The kit pins the 2022.1.0 preview build, which reads metadata v38 and v39 (Unity 6000.3)."
+    },
+    {
+      "id": "ue4ss-stable",
+      "instead": "ue4ss",
+      "why": "The stable UE4SS tag lags the experimental release. The kit installs experimental-latest."
+    },
+    {
+      "id": "bepinex6-pre2",
+      "instead": "melonloader",
+      "why": "BepInEx 6.0.0-pre.2 is an old prerelease. Mono games get current BepInEx 5. IL2CPP gets current MelonLoader."
+    },
+    {
+      "id": "cheat-engine-download",
+      "instead": null,
+      "why": "The Cheat Engine GitHub release ships no binary. The kit does not download the bundled website installer."
+    },
+    {
+      "id": "reclass-rar",
+      "instead": null,
+      "why": "ReClass.NET's only published binary is the 2019 v1.2 rar. The source kept changing through 2024 and published no newer binary."
+    },
+    {
+      "id": "3dmigoto-tag",
+      "instead": null,
+      "why": "The tagged 3Dmigoto release is from 2018, the repository has continued, and that release attaches every historical zip so one pattern cannot select a current file."
+    },
+    {
+      "id": "sinai-unityexplorer",
+      "instead": "unityexplorer-bepinex5",
+      "why": "sinai-dev/UnityExplorer is archived. The kit uses the yukieiji fork."
+    },
+    {
+      "id": "frosty-rewrite",
+      "instead": "frosty-editor",
+      "why": "FrostyToolsuite/FrostyToolsuite publishes no release. The kit installs the stable Editor and Mod Manager zips."
+    },
+    {
+      "id": "ldtk-installer",
+      "instead": "ldtk",
+      "why": "LDtk's Windows file is an installer. The kit unpacks it with 7-Zip and does not run it."
+    },
+    {
+      "id": "openbor-rar",
+      "instead": "openbor",
+      "why": "OpenBOR's Windows file is a rar. The kit unpacks it with 7-Zip."
+    },
+    {
+      "id": "fighter-factory-installer",
+      "instead": "fighter-factory",
+      "why": "The old dump only had an installer. The kit downloads the official Windows portable zip."
+    }
+  ]
+}

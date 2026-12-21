@@ -1,0 +1,753 @@
+{
+  "wasm-tools": {
+    "assets": [
+      "wasm-tools-1.261.0-aarch64-linux.tar.gz",
+      "wasm-tools-1.261.0-aarch64-macos.tar.gz",
+      "wasm-tools-1.261.0-aarch64-musl.tar.gz",
+      "wasm-tools-1.261.0-aarch64-windows.zip",
+      "wasm-tools-1.261.0-riscv64-linux.tar.gz",
+      "wasm-tools-1.261.0-wasm32-wasip1.tar.gz",
+      "wasm-tools-1.261.0-x86_64-linux.tar.gz",
+      "wasm-tools-1.261.0-x86_64-macos.tar.gz",
+      "wasm-tools-1.261.0-x86_64-musl.tar.gz",
+      "wasm-tools-1.261.0-x86_64-windows.zip"
+    ],
+    "expect": "wasm-tools-1.261.0-x86_64-windows.zip"
+  },
+  "apktool": {
+    "assets": [
+      "apktool_3.0.3.jar"
+    ],
+    "expect": "apktool_3.0.3.jar"
+  },
+  "jadx": {
+    "assets": [
+      "jadx-1.5.6.zip",
+      "jadx-gui-1.5.6-win.zip",
+      "jadx-gui-1.5.6-with-jre-win.zip"
+    ],
+    "expect": "jadx-1.5.6.zip"
+  },
+  "kaitai": {
+    "assets": [
+      "kaitai-struct-compiler-0.11.msi",
+      "kaitai-struct-compiler-0.11.zip",
+      "kaitai-struct-compiler_0.11_all.deb"
+    ],
+    "expect": "kaitai-struct-compiler-0.11.zip"
+  },
+  "pyinstxtractor-ng": {
+    "assets": [
+      "pyinstxtractor-ng",
+      "pyinstxtractor-ng.exe"
+    ]
+  },
+  "ghidra": {
+    "assets": [
+      "ghidra_12.1.4_PUBLIC_20260921.zip"
+    ],
+    "expect": "ghidra_12.1.4_PUBLIC_20260921.zip"
+  },
+  "imhex": {
+    "assets": [
+      "imhex-1.38.1-Windows-arm64.msi",
+      "imhex-1.38.1-Windows-Portable-arm64.zip",
+      "imhex-1.38.1-Windows-Portable-NoGPU-x86_64.zip",
+      "imhex-1.38.1-Windows-Portable-x86_64.zip",
+      "imhex-1.38.1-Windows-x86_64.msi"
+    ],
+    "expect": "imhex-1.38.1-Windows-Portable-x86_64.zip"
+  },
+  "die": {
+    "assets": [
+      "die_win32_4.0.0.zip",
+      "die_win64_4.0.0.zip",
+      "die_win64_qt6_4.0.0.zip",
+      "die_winarm64_qt6_4.0.0.zip",
+      "die_4.0.0_mac_portable_x86_64_qt6.zip",
+      "Detect_It_Easy-4.0.0-x86_64.AppImage",
+      "die_sourcecode_4.0.0.tar.gz"
+    ],
+    "expect": "die_win64_qt6_4.0.0.zip"
+  },
+  "x64dbg": {
+    "assets": [
+      "snapshot_2026-05-27_12-11.zip",
+      "symbols-snapshot_2026-05-27_12-11.zip",
+      "x64dbg-pluginsdk.zip"
+    ],
+    "expect": "snapshot_2026-05-27_12-11.zip"
+  },
+  "pe-bear": {
+    "assets": [
+      "PE-bear_0.7.2_qt5_x64_win_vs17.zip",
+      "PE-bear_0.7.2_qt6_x64_macos.app.zip",
+      "PE-bear_0.7.2_qt6_x64_win_vs22.zip",
+      "PE-bear_0.7.2_qt6_x86_64_linux.AppImage"
+    ],
+    "expect": "PE-bear_0.7.2_qt6_x64_win_vs22.zip"
+  },
+  "dnspyex": {
+    "assets": [
+      "dnSpy-net-win32.zip",
+      "dnSpy-net-win64.zip",
+      "dnSpy-netframework.zip"
+    ],
+    "expect": "dnSpy-net-win64.zip"
+  },
+  "ilspy": {
+    "assets": [
+      "ILSpy_windows_11.1.0.9782-arm64.zip",
+      "ILSpy_windows_11.1.0.9782-x64.zip",
+      "ILSpy_windows_selfcontained_11.1.0.9782-x64.zip"
+    ],
+    "expect": "ILSpy_windows_selfcontained_11.1.0.9782-x64.zip"
+  },
+  "assetripper": {
+    "assets": [
+      "AssetRipper_win_arm64.zip",
+      "AssetRipper_win_x64.zip",
+      "AssetRipper_linux_x64.tar.xz"
+    ],
+    "expect": "AssetRipper_win_x64.zip"
+  },
+  "il2cppdumper": {
+    "assets": [
+      "Il2CppDumper-net6-v6.7.46.zip",
+      "Il2CppDumper-net6-win-v6.7.46.zip",
+      "Il2CppDumper-net7-win-v6.7.46.zip",
+      "Il2CppDumper-win-v6.7.46.zip"
+    ],
+    "expect": "Il2CppDumper-win-v6.7.46.zip"
+  },
+  "fmodel": {
+    "assets": [
+      "FModel.zip"
+    ],
+    "expect": "FModel.zip"
+  },
+  "fmodel-mcp": {
+    "assets": [
+      "fmodel-mcp-1.2.0-source.zip",
+      "fmodel-mcp-1.2.0-source.zip.sha256",
+      "fmodel-mcp-1.2.0-win-x64.zip",
+      "fmodel-mcp-1.2.0-win-x64.zip.sha256"
+    ],
+    "expect": "fmodel-mcp-1.2.0-win-x64.zip"
+  },
+  "craft-anything": {
+    "assets": [
+      "SHA256SUMS.txt",
+      "SHA256SUMS.txt.asc",
+      "craft-anything-0.7.0-linux-x86_64.AppImage",
+      "craft-anything-0.7.0-windows-arm64-portable.zip",
+      "craft-anything-0.7.0-windows-arm64.msi",
+      "craft-anything-0.7.0-windows-x64-portable.zip",
+      "craft-anything-0.7.0-windows-x64.msi"
+    ],
+    "expect": "craft-anything-0.7.0-windows-x64-portable.zip"
+  },
+  "repak": {
+    "assets": [
+      "repak_cli-x86_64-pc-windows-msvc.msi",
+      "repak_cli-x86_64-pc-windows-msvc.zip",
+      "repak_cli-x86_64-pc-windows-msvc.zip.sha256"
+    ],
+    "expect": "repak_cli-x86_64-pc-windows-msvc.zip"
+  },
+  "retoc": {
+    "assets": [
+      "retoc_cli-x86_64-pc-windows-msvc.zip",
+      "retoc_cli-x86_64-pc-windows-msvc.zip.sha256",
+      "retoc_cli-installer.ps1"
+    ],
+    "expect": "retoc_cli-x86_64-pc-windows-msvc.zip"
+  },
+  "uabea": {
+    "assets": [
+      "uabea-ubuntu.zip",
+      "uabea-windows.zip"
+    ],
+    "expect": "uabea-windows.zip"
+  },
+  "bepinex5": {
+    "assets": [
+      "BepInEx_linux_x64_5.4.23.5.zip",
+      "BepInEx_Patcher_5.4.23.5.zip",
+      "BepInEx_win_x64_5.4.23.5.zip",
+      "BepInEx_win_x86_5.4.23.5.zip"
+    ],
+    "expect": "BepInEx_win_x64_5.4.23.5.zip"
+  },
+  "melonloader": {
+    "assets": [
+      "MelonLoader.Installer.exe",
+      "MelonLoader.x64.zip",
+      "MelonLoader.x86.zip"
+    ],
+    "expect": "MelonLoader.x64.zip"
+  },
+  "unityexplorer-bepinex5": {
+    "assets": [
+      "UnityExplorer.BepInEx5.Mono.zip",
+      "UnityExplorer.BepInEx6.Mono.zip",
+      "UnityExplorer.MelonLoader.IL2CPP.zip",
+      "UnityExplorer.MelonLoader.IL2CPP.net6preview.zip",
+      "UnityExplorer.Standalone.Mono.zip"
+    ],
+    "expect": "UnityExplorer.BepInEx5.Mono.zip"
+  },
+  "unityexplorer-bepinex6": {
+    "assets": [
+      "UnityExplorer.BepInEx5.Mono.zip",
+      "UnityExplorer.BepInEx6.Mono.zip",
+      "UnityExplorer.MelonLoader.IL2CPP.zip"
+    ],
+    "expect": "UnityExplorer.BepInEx6.Mono.zip"
+  },
+  "unityexplorer-melon-il2cpp": {
+    "assets": [
+      "UnityExplorer.BepInEx5.Mono.zip",
+      "UnityExplorer.MelonLoader.IL2CPP.zip",
+      "UnityExplorer.MelonLoader.IL2CPP.net6preview.zip",
+      "UnityExplorer.MelonLoader.Mono.zip"
+    ],
+    "expect": "UnityExplorer.MelonLoader.IL2CPP.zip"
+  },
+  "ue4ss": {
+    "assets": [
+      "UE4SS_v3.0.1-1164-g5e627997.zip",
+      "zCustomGameConfigs.zip",
+      "zDEV-UE4SS_v3.0.1-1164-g5e627997.zip",
+      "zMapGenBP.zip"
+    ],
+    "expect": "UE4SS_v3.0.1-1164-g5e627997.zip"
+  },
+  "minhook": {
+    "assets": [
+      "MinHook_134_bin.zip",
+      "MinHook_134_lib.zip"
+    ],
+    "expect": "MinHook_134_bin.zip"
+  },
+  "safetyhook": {
+    "assets": [
+      "safetyhook-amalgamated-zydis.zip",
+      "safetyhook-amalgamated.zip"
+    ],
+    "expect": "safetyhook-amalgamated-zydis.zip"
+  },
+  "uassetgui": {
+    "assets": [
+      "UAssetGUI.exe"
+    ]
+  },
+  "directxtex": {
+    "assets": [
+      "texassemble.exe",
+      "texassemble_arm64.exe",
+      "texconv.exe",
+      "texconv_arm64.exe",
+      "texdiag.exe",
+      "texdiag_arm64.exe"
+    ]
+  },
+  "frosty-editor": {
+    "assets": [
+      "FrostyEditor.zip",
+      "FrostyModManager.zip"
+    ],
+    "expect": "FrostyEditor.zip"
+  },
+  "frosty-modmanager": {
+    "assets": [
+      "FrostyEditor.zip",
+      "FrostyModManager.zip"
+    ],
+    "expect": "FrostyModManager.zip"
+  },
+  "godot": {
+    "assets": [
+      "Godot_v4.7.2-stable_android_editor.apk",
+      "Godot_v4.7.2-stable_mono_win32.zip",
+      "Godot_v4.7.2-stable_mono_win64.zip",
+      "Godot_v4.7.2-stable_mono_windows_arm64.zip",
+      "Godot_v4.7.2-stable_win64.exe.zip",
+      "Godot_v4.7.2-stable_windows_arm64.exe.zip"
+    ],
+    "expect": "Godot_v4.7.2-stable_mono_win64.zip"
+  },
+  "gdre": {
+    "assets": [
+      "GDRE_tools-v2.7.3-android.apk",
+      "GDRE_tools-v2.7.3-linux.zip",
+      "GDRE_tools-v2.7.3-macos.zip",
+      "GDRE_tools-v2.7.3-windows.zip"
+    ],
+    "expect": "GDRE_tools-v2.7.3-windows.zip"
+  },
+  "ikemen-go": {
+    "assets": [
+      "Ikemen_GO-v1.0.0-android.zip",
+      "Ikemen_GO-v1.0.0-linux.zip",
+      "Ikemen_GO-v1.0.0-macos.zip",
+      "Ikemen_GO-v1.0.0-windows.zip",
+      "SHA256SUMS.txt",
+      "work.zip"
+    ],
+    "expect": "Ikemen_GO-v1.0.0-windows.zip"
+  },
+  "pixelorama": {
+    "assets": [
+      "Pixelorama-Linux-64bit.tar.gz",
+      "Pixelorama-Windows-32bit.zip",
+      "Pixelorama-Windows-64bit.zip",
+      "Pixelorama.apk",
+      "Pixelorama_v1.2.3_setup.exe"
+    ],
+    "expect": "Pixelorama-Windows-64bit.zip"
+  },
+  "7zip": {
+    "assets": [
+      "7z2604-arm.exe",
+      "7z2604-arm64.exe",
+      "7z2604-extra.7z",
+      "7z2604-x64.exe",
+      "7z2604-x64.msi",
+      "7z2604.exe",
+      "7z2604.msi",
+      "7zr.exe"
+    ],
+    "expect": "7z2604-x64.msi"
+  },
+  "ldtk": {
+    "assets": [
+      "latest.yml",
+      "LDtk-1.5.3-installer.exe",
+      "LDtk-1.5.3-installer.exe.blockmap",
+      "mac-distribution.zip",
+      "ubuntu-distribution.zip"
+    ],
+    "expect": "LDtk-1.5.3-installer.exe"
+  },
+  "openbor": {
+    "assets": [
+      "OpenBOR-Android.v4.0.Build.7533.apk",
+      "OpenBOR-Linux-x64-v4.0.Build.7533.AppImage",
+      "OpenBOR-Linux-x86-v4.0.Build.7533.AppImage",
+      "OpenBOR.v4.0.Build.7533.rar"
+    ],
+    "expect": "OpenBOR.v4.0.Build.7533.rar"
+  },
+  "hd2-runtime-sdk": {
+    "assets": [
+      "HD2Runtime-0.30.3-example-projects.zip",
+      "HD2Runtime-0.30.3-runtime.zip",
+      "HD2Runtime-0.30.3-sdk.zip",
+      "HD2Runtime-ModTemplate-0.30.3.zip",
+      "SHA256SUMS.txt"
+    ],
+    "expect": "HD2Runtime-0.30.3-sdk.zip"
+  },
+  "hd2-runtime": {
+    "assets": [
+      "HD2Runtime-0.30.3-example-projects.zip",
+      "HD2Runtime-0.30.3-runtime.zip",
+      "HD2Runtime-0.30.3-sdk.zip",
+      "HD2Runtime-ModTemplate-0.30.3.zip",
+      "SHA256SUMS.txt"
+    ],
+    "expect": "HD2Runtime-0.30.3-runtime.zip"
+  },
+  "hd2-runtime-examples": {
+    "assets": [
+      "HD2Runtime-0.30.3-example-projects.zip",
+      "HD2Runtime-0.30.3-runtime.zip",
+      "HD2Runtime-0.30.3-sdk.zip",
+      "HD2Runtime-ModTemplate-0.30.3.zip",
+      "SHA256SUMS.txt"
+    ],
+    "expect": "HD2Runtime-0.30.3-example-projects.zip"
+  },
+  "hd2-runtime-template": {
+    "assets": [
+      "HD2Runtime-0.30.3-example-projects.zip",
+      "HD2Runtime-0.30.3-runtime.zip",
+      "HD2Runtime-0.30.3-sdk.zip",
+      "HD2Runtime-ModTemplate-0.30.3.zip",
+      "SHA256SUMS.txt"
+    ],
+    "expect": "HD2Runtime-ModTemplate-0.30.3.zip"
+  },
+  "hd2-modbuilder": {
+    "assets": [
+      "HD2Runtime-ModBuilder-v1.7.1-win-x64.zip",
+      "HD2Runtime-ModBuilder-v1.7.1-win-x64.zip.sha256",
+      "modbuilder-update-v2.json",
+      "modbuilder-update.json"
+    ],
+    "expect": "HD2Runtime-ModBuilder-v1.7.1-win-x64.zip"
+  },
+  "hd2-sdk-community": {
+    "assets": [
+      "HD2SDK-CommunityEdition-source.zip",
+      "HD2SDK-CommunityEditionV3-11-0.zip"
+    ],
+    "expect": "HD2SDK-CommunityEditionV3-11-0.zip"
+  },
+  "bingus-shared-loader": {
+    "assets": [
+      "Bingus-Shared-Loader-v19.zip",
+      "BingusSharedLoader-source-v19.zip",
+      "SHA256SUMS.txt"
+    ],
+    "expect": "Bingus-Shared-Loader-v19.zip"
+  },
+  "upx": {
+    "assets": [
+      "upx-5.3.0-amd64_linux.tar.xz",
+      "upx-5.3.0-arm64_linux.tar.xz",
+      "upx-5.3.0-armeb_linux.tar.xz",
+      "upx-5.3.0-arm_linux.tar.xz",
+      "upx-5.3.0-dos.zip",
+      "upx-5.3.0-i386_linux.tar.xz",
+      "upx-5.3.0-mipsel_linux.tar.xz",
+      "upx-5.3.0-mips_linux.tar.xz",
+      "upx-5.3.0-powerpc64le_linux.tar.xz",
+      "upx-5.3.0-powerpc_linux.tar.xz",
+      "upx-5.3.0-riscv64_linux.tar.xz",
+      "upx-5.3.0-src.tar.xz",
+      "upx-5.3.0-win32.zip",
+      "upx-5.3.0-win64.zip"
+    ],
+    "expect": "upx-5.3.0-win64.zip"
+  },
+  "yara": {
+    "assets": [
+      "yara-4.6.0-2443-win32.zip",
+      "yara-4.6.0-2443-win64.zip"
+    ],
+    "expect": "yara-4.6.0-2443-win64.zip"
+  },
+  "gore-sym": {
+    "assets": [
+      "GoReSym-linux.zip",
+      "GoReSym-mac.zip",
+      "GoReSym-windows.zip"
+    ],
+    "expect": "GoReSym-windows.zip"
+  },
+  "dependencies": {
+    "assets": [
+      "Dependencies_x64_Debug.zip",
+      "Dependencies_x64_Release.zip",
+      "Dependencies_x64_Release_.without.peview.exe.zip",
+      "Dependencies_x86_Debug.zip",
+      "Dependencies_x86_Release.zip",
+      "Dependencies_x86_Release_.without.peview.exe.zip"
+    ],
+    "expect": "Dependencies_x64_Release.zip"
+  },
+  "rizin": {
+    "assets": [
+      "rizin-macos-v0.9.1.pkg",
+      "rizin-src-v0.9.1.tar.xz",
+      "rizin-v0.9.1-android-aarch64.tar.gz",
+      "rizin-v0.9.1-android-arm.tar.gz",
+      "rizin-v0.9.1-android-x86_64.tar.gz",
+      "rizin-v0.9.1-static-x86_64.tar.xz",
+      "rizin-windows-shared64-v0.9.1.zip",
+      "rizin-windows-static-v0.9.1.zip",
+      "rizin_installer-v0.9.1-x86.exe",
+      "rizin_installer-v0.9.1-x86_64.exe"
+    ],
+    "expect": "rizin-windows-static-v0.9.1.zip"
+  },
+  "systeminformer": {
+    "assets": [
+      "systeminformer-4.0.26241.138-bin.zip",
+      "systeminformer-4.0.26241.138-release-setup.exe"
+    ],
+    "expect": "systeminformer-4.0.26241.138-bin.zip"
+  },
+  "vineflower": {
+    "assets": [
+      "vineflower-1.12.0-slim.jar",
+      "vineflower-1.12.0.jar"
+    ],
+    "expect": "vineflower-1.12.0.jar"
+  },
+  "uber-apk-signer": {
+    "assets": [
+      "checksum-sha256.txt",
+      "uber-apk-signer-1.3.0.jar"
+    ],
+    "expect": "uber-apk-signer-1.3.0.jar"
+  },
+  "wolvenkit": {
+    "assets": [
+      "WolvenKit-9.1.0.zip",
+      "WolvenKit.Console-9.1.0.zip",
+      "WolvenKit.ConsoleLinux-9.1.0.zip",
+      "WolvenKit.Unpacker-9.1.0.zip",
+      "WolvenKitSetup-9.1.0.exe"
+    ],
+    "expect": "WolvenKit-9.1.0.zip"
+  },
+  "wolvenkit-cli": {
+    "assets": [
+      "WolvenKit-9.1.0.zip",
+      "WolvenKit.Console-9.1.0.zip",
+      "WolvenKit.ConsoleLinux-9.1.0.zip",
+      "WolvenKit.Unpacker-9.1.0.zip",
+      "WolvenKitSetup-9.1.0.exe"
+    ],
+    "expect": "WolvenKit.Console-9.1.0.zip"
+  },
+  "modengine2": {
+    "assets": [
+      "ModEngine-2.1.0.0-win64.zip"
+    ],
+    "expect": "ModEngine-2.1.0.0-win64.zip"
+  },
+  "smithbox": {
+    "assets": [
+      "Smithbox_2_2_6_2026_09_20_b.zip"
+    ],
+    "expect": "Smithbox_2_2_6_2026_09_20_b.zip"
+  },
+  "crowbar": {
+    "assets": [
+      "Crowbar_2023-02-16_0.74.7z"
+    ],
+    "expect": "Crowbar_2023-02-16_0.74.7z"
+  },
+  "bspsrc": {
+    "assets": [
+      "bspsrc-jar-only.zip",
+      "bspsrc-linux.zip",
+      "bspsrc-windows.zip"
+    ],
+    "expect": "bspsrc-jar-only.zip"
+  },
+  "source2viewer": {
+    "assets": [
+      "cli-linux-arm.zip",
+      "cli-linux-arm64.zip",
+      "cli-linux-x64.zip",
+      "cli-macos-arm64.zip",
+      "cli-macos-x64.zip",
+      "cli-windows-arm64.zip",
+      "cli-windows-x64.zip",
+      "Source2Viewer.exe",
+      "ValveResourceFormat.nupkg",
+      "ValveResourceFormat.Renderer.nupkg"
+    ]
+  },
+  "source2viewer-cli": {
+    "assets": [
+      "cli-linux-arm.zip",
+      "cli-linux-arm64.zip",
+      "cli-linux-x64.zip",
+      "cli-macos-arm64.zip",
+      "cli-macos-x64.zip",
+      "cli-windows-arm64.zip",
+      "cli-windows-x64.zip",
+      "Source2Viewer.exe",
+      "ValveResourceFormat.nupkg",
+      "ValveResourceFormat.Renderer.nupkg"
+    ],
+    "expect": "cli-windows-x64.zip"
+  },
+  "undertalemodtool": {
+    "assets": [
+      "UndertaleModTool_v0.9.2.0-Windows-SingleFile.zip",
+      "UndertaleModTool_v0.9.2.0-Windows.zip",
+      "UTMT_CLI_v0.9.2.0-macOS-x86.zip",
+      "UTMT_CLI_v0.9.2.0-macOS.zip",
+      "UTMT_CLI_v0.9.2.0-Ubuntu.zip",
+      "UTMT_CLI_v0.9.2.0-Windows.zip"
+    ],
+    "expect": "UndertaleModTool_v0.9.2.0-Windows.zip"
+  },
+  "utmt-cli": {
+    "assets": [
+      "UndertaleModTool_v0.9.2.0-Windows-SingleFile.zip",
+      "UndertaleModTool_v0.9.2.0-Windows.zip",
+      "UTMT_CLI_v0.9.2.0-macOS-x86.zip",
+      "UTMT_CLI_v0.9.2.0-macOS.zip",
+      "UTMT_CLI_v0.9.2.0-Ubuntu.zip",
+      "UTMT_CLI_v0.9.2.0-Windows.zip"
+    ],
+    "expect": "UTMT_CLI_v0.9.2.0-Windows.zip"
+  },
+  "rpfm": {
+    "assets": [
+      "rpfm-v5.3.3-x86_64-pc-windows-msvc.zip",
+      "rpfm-v5.3.3-x86_64-unknown-linux-gnu.tar.zst",
+      "rpfm-v5.3.3.flatpak"
+    ],
+    "expect": "rpfm-v5.3.3-x86_64-pc-windows-msvc.zip"
+  },
+  "nstool": {
+    "assets": [
+      "nstool-v1.9.2-macos_arm64.zip",
+      "nstool-v1.9.2-macos_x86_64.zip",
+      "nstool-v1.9.2-ubuntu_x86_64.zip",
+      "nstool-v1.9.2-win_x64.zip",
+      "nstool-v1.9.2-win_x86.zip"
+    ],
+    "expect": "nstool-v1.9.2-win_x64.zip"
+  },
+  "switch-toolbox": {
+    "assets": [
+      "Toolbox-Latest.zip",
+      "Toolbox.May.31.2025.zip"
+    ],
+    "expect": "Toolbox-Latest.zip"
+  },
+  "wadtools": {
+    "assets": [
+      "wadtools-0.5.7-linux-x64.zip",
+      "wadtools-0.5.7-macos-x64.zip",
+      "wadtools-0.5.7-windows-x64.zip"
+    ],
+    "expect": "wadtools-0.5.7-windows-x64.zip"
+  },
+  "quickbms": {
+    "assets": [
+      "quickbms_linux.zip",
+      "quickbms_macosx.zip",
+      "quickbms_win.zip"
+    ],
+    "expect": "quickbms_win.zip"
+  },
+  "neoxtractor": {
+    "assets": [
+      "neoxtractor-linux.tar.gz",
+      "neoxtractor-macos-arm64.tar.gz",
+      "neoxtractor-macos-x64.tar.gz",
+      "neoxtractor-windows.zip"
+    ],
+    "expect": "neoxtractor-windows.zip"
+  },
+  "ritobin-tools": {
+    "assets": [
+      "ritobin-tools-0.2.3-linux-x64.zip",
+      "ritobin-tools-0.2.3-macos-x64.zip",
+      "ritobin-tools-0.2.3-windows-x64.zip"
+    ],
+    "expect": "ritobin-tools-0.2.3-windows-x64.zip"
+  },
+  "lol2gltf": {
+    "assets": [
+      "lol2gltf.exe"
+    ],
+    "expect": "lol2gltf.exe"
+  },
+  "vgmstream": {
+    "assets": [
+      "foo_input_vgmstream.fb2k-component",
+      "vgmstream-linux.zip",
+      "vgmstream-mac.zip",
+      "vgmstream-wasm.zip",
+      "vgmstream-win.zip",
+      "vgmstream-win64.zip"
+    ],
+    "expect": "vgmstream-win64.zip"
+  },
+  "cpp2il": {
+    "assets": [
+      "Cpp2IL-2022.1.0-pre-release.21-Linux",
+      "Cpp2IL-2022.1.0-pre-release.21-Linux-ARM64",
+      "Cpp2IL-2022.1.0-pre-release.21-OSX",
+      "Cpp2IL-2022.1.0-pre-release.21-OSX-ARM64",
+      "Cpp2IL-2022.1.0-pre-release.21-Windows-ARM64.exe",
+      "Cpp2IL-2022.1.0-pre-release.21-Windows-Netframework472.zip",
+      "Cpp2IL-2022.1.0-pre-release.21-Windows.exe",
+      "Cpp2IL.Plugin.Pdb.dll"
+    ],
+    "expect": "Cpp2IL-2022.1.0-pre-release.21-Windows.exe"
+  },
+  "ree-pak": {
+    "assets": [
+      "ree-pak-cli.exe"
+    ],
+    "expect": "ree-pak-cli.exe"
+  },
+  "unluac": {
+    "assets": [
+      "unluac-2.0.0-linux-x86_64",
+      "unluac-2.0.0-macos-aarch64",
+      "unluac-2.0.0-macos-x86_64",
+      "unluac-2.0.0-windows-x86_64.exe",
+      "unluac_wasm_bg.wasm"
+    ],
+    "expect": "unluac-2.0.0-windows-x86_64.exe"
+  },
+  "pycdc": {
+    "assets": [
+      "pycdas.aarch64",
+      "pycdas.exe",
+      "pycdas.x86_64",
+      "pycdc.aarch64",
+      "pycdc.exe",
+      "pycdc.x86_64"
+    ]
+  },
+  "ffdec": {
+    "assets": [
+      "ffdec_26.6.0.AppImage",
+      "ffdec_26.6.0.deb",
+      "ffdec_26.6.0.msi",
+      "ffdec_26.6.0.pkg",
+      "ffdec_26.6.0.zip",
+      "ffdec_26.6.0_macosx.zip",
+      "ffdec_lib_26.6.0.zip",
+      "ffdec_lib_javadoc_26.6.0.zip"
+    ],
+    "expect": "ffdec_26.6.0.zip"
+  },
+  "de4dotex": {
+    "assets": [
+      "de4dotEx-3.12.0-net10.0-linux-x64.zip",
+      "de4dotEx-3.12.0-net10.0-win-x64.zip",
+      "de4dotEx-3.12.0-net48.zip",
+      "de4dotEx-3.12.0-x64.deb"
+    ],
+    "expect": "de4dotEx-3.12.0-net10.0-win-x64.zip"
+  },
+  "yara-x": {
+    "assets": [
+      "yara-x-capi-v1.25.0-aarch64-pc-windows-msvc.zip",
+      "yara-x-capi-v1.25.0-x86_64-pc-windows-msvc.zip",
+      "yara-x-v1.25.0-aarch64-apple-darwin.tar.gz",
+      "yara-x-v1.25.0-aarch64-pc-windows-msvc.zip",
+      "yara-x-v1.25.0-aarch64-unknown-linux-gnu.tar.gz",
+      "yara-x-v1.25.0-x86_64-apple-darwin.tar.gz",
+      "yara-x-v1.25.0-x86_64-pc-windows-msvc.zip",
+      "yara-x-v1.25.0-x86_64-unknown-linux-gnu.tar.gz"
+    ],
+    "expect": "yara-x-v1.25.0-x86_64-pc-windows-msvc.zip"
+  },
+  "redress": {
+    "assets": [
+      "redress-v1.2.109-linux-amd64.tar.gz",
+      "redress-v1.2.109-macos.tar.gz",
+      "redress-v1.2.109-windows.zip"
+    ],
+    "expect": "redress-v1.2.109-windows.zip"
+  },
+  "me3": {
+    "assets": [
+      "attestations.intoto.jsonl",
+      "installer.sh",
+      "me3-debug-info.zip",
+      "me3-linux-amd64.tar.gz",
+      "me3-windows-amd64.zip",
+      "me3_installer.exe",
+      "vendor.tar.zstd"
+    ],
+    "expect": "me3-windows-amd64.zip"
+  }
+}
